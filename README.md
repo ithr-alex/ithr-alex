@@ -7,7 +7,6 @@ As a results-driven individual, I am dedicated to building lasting relationships
 If you are currently seeking new job opportunities or in need of technical specialists, don't hesitate to get in touch with me. I'm enthusiastic about connecting with you and providing assistance for your recruitment requirements.
 
 - 🔭 I’m currently working on my own HR tech startup
-- 🌱 I’m currently learning Python and SQL
 
 - 💬 Ask me about technical recruitment 
 - 📫 How to reach me: [![Telegram Badge](https://img.shields.io/badge/-alexsh-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/ithr_alex) [![Gmail Badge](https://img.shields.io/badge/-Gmail-red?style=flat&logo=Gmail&logoColor=white)](mailto:alex.sheshnev@gmail.com) [![Youtube Badge](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtube.com/@ithr_alex/playlists) [![Linkedin Badge](https://img.shields.io/badge/Linkedin-blue?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/alex-sheshnev/) 
