@@ -9,9 +9,7 @@ If you are currently seeking new job opportunities or in need of technical speci
 - 🔭 I’m currently working on my own HR tech startup
 
 - 💬 Ask me about technical recruitment 
-- 📫 How to reach me: [![Telegram Badge](https://img.shields.io/badge/-alexsh-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/ithr_alex)
-- [![Gmail Badge](https://img.shields.io/badge/-Gmail-red?style=flat&logo=Gmail&logoColor=white)](mailto:alex.sheshnev@gmail.com)
-- [![Linkedin Badge](https://img.shields.io/badge/Linkedin-blue?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/alex-sheshnev/) 
+- 📫 How to reach me: [![Telegram Badge](https://img.shields.io/badge/-alexsh-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/ithr_alex) [![Linkedin Badge](https://img.shields.io/badge/Linkedin-blue?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/alex-sheshnev/) 
 
 ---
 
